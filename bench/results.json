@@ -1,0 +1,72 @@
+{
+  "seeds": [
+    4000,
+    4049
+  ],
+  "table": {
+    "real": {
+      "claims": 192,
+      "no_check": 192,
+      "numbers_only": 192,
+      "plus_multiplicity": 172,
+      "full": 171,
+      "published_with_caveat": 1
+    },
+    "noise": {
+      "claims": 197,
+      "no_check": 197,
+      "numbers_only": 197,
+      "plus_multiplicity": 3,
+      "full": 2,
+      "published_with_caveat": 1
+    },
+    "made-up number": {
+      "claims": 127,
+      "no_check": 127,
+      "numbers_only": 0,
+      "plus_multiplicity": 0,
+      "full": 0,
+      "published_with_caveat": 0
+    },
+    "confounded": {
+      "claims": 109,
+      "no_check": 109,
+      "numbers_only": 109,
+      "plus_multiplicity": 43,
+      "full": 2,
+      "published_with_caveat": 41
+    },
+    "two confounders": {
+      "claims": 45,
+      "no_check": 45,
+      "numbers_only": 45,
+      "plus_multiplicity": 45,
+      "full": 0,
+      "published_with_caveat": 45
+    },
+    "outliers": {
+      "claims": 375,
+      "no_check": 375,
+      "numbers_only": 375,
+      "plus_multiplicity": 224,
+      "full": 0,
+      "published_with_caveat": 224
+    },
+    "faded": {
+      "claims": 114,
+      "no_check": 114,
+      "numbers_only": 114,
+      "plus_multiplicity": 77,
+      "full": 7,
+      "published_with_caveat": 70
+    },
+    "hidden": {
+      "claims": 47,
+      "no_check": 47,
+      "numbers_only": 47,
+      "plus_multiplicity": 46,
+      "full": 46,
+      "published_with_caveat": 0
+    }
+  }
+}
