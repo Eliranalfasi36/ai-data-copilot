@@ -69,7 +69,7 @@ Reproduce with `python -m bench.run`.
 
 ```bash
 pip install -r requirements.txt
-streamlit run app.py                                      # opens with a synthetic example
+streamlit run app.py --server.address localhost           # opens with a synthetic example
 python -m pytest -q                                       # tests
 COPILOT_DATA_DIR=examples python -m src.mcp_server        # tools for Claude Desktop or another agent
 ```

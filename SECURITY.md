@@ -15,5 +15,8 @@
   checks, so its name can appear in your own report.
 - **Averages can still reveal something.** Someone who combines overlapping groups, or a group where everyone
   has the same value, could work out an individual's figure. Do not treat the payload as anonymous.
+- Start the app with `--server.address localhost`, as in the README. Without it, others on your network can
+  open the app.
+- Do not deploy it publicly with an API key set: visitors would spend your credit. Files uploaded to a public
+  copy go to the hosting server, so use only synthetic or public data there.
 - Do not load employer or customer data without permission from its owner, even with these safeguards.
-- Public deployment (e.g. Streamlit Community Cloud) works without an API key: the deterministic baseline runs on its own. Do not set an API key on a public deployment: visitors would spend your credit.
