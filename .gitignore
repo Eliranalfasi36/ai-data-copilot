@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.key
+*.pem
+.streamlit/secrets.toml
+# Never commit data. The one synthetic example is allowed.
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.db
+!examples/customers.csv
